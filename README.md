@@ -1,1 +1,1 @@
-# WIN-Swordland-Legion-1
+# GDG-Swordland-Legion-1
